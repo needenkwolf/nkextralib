@@ -1,0 +1,5 @@
+nkextralib
+c shared library
+
+to install it using bash:
+> bash nkextralib_install.sh
