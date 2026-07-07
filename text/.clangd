@@ -1,4 +1,0 @@
-CompileFlags:
-  Add:
-    - "-I/usr/local/lib/nkextralib/include"
-    - "-I/home/needenk/Documents/C programs/nkextralib/text/include"
